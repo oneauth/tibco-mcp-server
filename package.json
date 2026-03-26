@@ -1,0 +1,25 @@
+{
+  "name": "tibco-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for TIBCO EMS, FTL, and Rendezvous messaging systems",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "tibco-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "pack": "npm pack"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "keywords": ["mcp", "tibco", "ems", "ftl", "rendezvous", "messaging"],
+  "license": "MIT"
+}
